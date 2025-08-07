@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Anna",
+    "age": 30,
+    "role": "Student",
+    "gender": "Female",
+    "isMarried": false,
+    "id": "654570d1-ce75-4eef-b0b5-011ec7b23964"
+  },
+  {
+    "name": "Jane",
+    "age": 24,
+    "role": "Staff",
+    "gender": "Female",
+    "isMarried": true,
+    "id": "d6ace079-de56-44da-b0bf-4d248830d0b0"
+  },
+  {
+    "name": "Daniel",
+    "age": 19,
+    "role": "Student",
+    "gender": "Male",
+    "isMarried": false,
+    "id": "c8e0af28-e935-4e3b-89ac-56769d1eadc4"
+  }
+]
